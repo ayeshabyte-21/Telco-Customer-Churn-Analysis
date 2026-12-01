@@ -99,6 +99,27 @@ See the `Screenshots/` folder for dashboard previews.
 | Tableau Dashboards | Completed |
 | Executive Summary | Completed |
 
+## 10. Dashboard Previews
+
+### Power BI
+
+**Customer Insights**
+![Customer Insights](Screenshots/01_Customer_Insights.png)
+
+**Churn Drivers**
+![Churn Drivers](Screenshots/02_Churn_Drivers.png)
+
+**Retention Analysis**
+![Retention Analysis](Screenshots/03_Retention_Analysis.png)
+
+### Tableau
+
+**Customer Churn Analysis**
+![Tableau Overview](Screenshots/04_Tableau_Customer_Churn_Overview.png)
+
+**Churn Drivers & Risk**
+![Tableau Risk](Screenshots/05_Tableau_Churn_Drivers_Risk.png)
+
 ---
 
 **Author:** Ayesha  
