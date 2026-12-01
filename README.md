@@ -118,7 +118,7 @@ See the `Screenshots/` folder for dashboard previews.
 ![Tableau Overview](Screenshots/04_Tableau_Customer_Churn_Overview.png)
 
 **Churn Drivers & Risk**
-![Tableau Risk](Screenshots/05_Tableau_Churn_Drivers_Risk.png)
+![Churn Drivers & Risk](Screenshots/05_Tableau_Churn_Drivers.png)
 
 ---
 
